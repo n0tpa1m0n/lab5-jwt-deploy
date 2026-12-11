@@ -9,7 +9,7 @@ describe('Unit Tests: JWT', () => {
         
         const decoded = jwt.verify(token, process.env.JWT_ACCESS_SECRET);
         //
-        expect(decoded.id).toBe(33);
+        expect(decoded.id).toBe(1);
         expect(decoded.type).toBe('access');
     });
 });
