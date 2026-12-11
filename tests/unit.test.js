@@ -1,4 +1,4 @@
-// проверяет, что функция генерации токена работает (выдает валидный JWT)
+// проверяет, что функция генерации токена работает 
 const jwt = require('jsonwebtoken');
 require('dotenv').config();
 
@@ -8,6 +8,7 @@ describe('Unit Tests: JWT', () => {
         const token = jwt.sign(payload, process.env.JWT_ACCESS_SECRET, { expiresIn: '15m' });
         
         const decoded = jwt.verify(token, process.env.JWT_ACCESS_SECRET);
+        //
         expect(decoded.id).toBe(1);
         expect(decoded.type).toBe('access');
     });

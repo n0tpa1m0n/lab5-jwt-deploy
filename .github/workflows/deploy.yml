@@ -1,3 +1,4 @@
+#конфигурации GitHub Actions при пуше тесты
 name: CI/CD Pipeline
 
 on:

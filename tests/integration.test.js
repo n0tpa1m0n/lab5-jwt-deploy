@@ -1,4 +1,4 @@
-//  проверяет регистрацию и вход через API s
+//  проверяет регистрацию и вход через API 
 const request = require('supertest');
 const express = require('express');
 const authRoutes = require('../routes/authRoutes');
@@ -21,7 +21,7 @@ describe('Integration Tests: API', () => {
         const res = await request(app)
             .post('/api/auth/login')
             .send({ name: 'testuser', password: 'wrongpassword' });
-        //
+        //200
         expect(res.statusCode).toEqual(401);
     });
 });
